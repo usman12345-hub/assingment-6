@@ -26,7 +26,63 @@
 //     }
 //     test();
 
- for(i = 1; i <= 50;i = i++){
-   document.write(i);
-   
- }
+//  for(i = 1; i <= 50; i++){
+//    document.write(i + '<br>');
+//  } 
+ 
+//  let i = 10;
+
+//  while (i <= 1) {
+
+//   document.write(i + '<br>');
+//    i++;
+//  }
+ 
+
+//  let students =  ['Ali', 'Ahmed','Sara','Zain']
+
+// students.push('fatima')
+
+// console.log(students);
+
+// students.shift('Ali')
+
+// console.log(students);
+
+// students.unshift('Usman')
+
+
+
+
+// console.log(students);
+
+
+
+// students.pop('Zain')
+
+// console.log(students);
+
+
+// let numbers = [10,20,30,40,50,60]
+
+
+
+// // let copy = numbers.slice(1 , 4);
+
+// // console.log(copy);
+
+// numbers.splice(2 , 3);
+
+// console.log(numbers);
+
+
+// let students = {
+// name : 'usman',
+// age : 12,
+// city : 'karachi',
+// course :' full stack foundation'
+// };
+
+// console.log(students.name);
+
+// console.log(students.city);
